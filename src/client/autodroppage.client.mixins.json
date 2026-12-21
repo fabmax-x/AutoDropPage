@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.xxfab.autodroppage.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ContainerScreenMixin", "ContainerScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
